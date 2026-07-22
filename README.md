@@ -1,6 +1,3 @@
-# cloud-projects-portfolio
-Production-Grade Cloud Architecture &amp; Big Data Portfolio. Enterprise blueprints, cross-platform migrations, and scalable data pipeline benchmarks (Apache Iceberg, Spark on EKS, SageMaker, Redshift ML).
-
 # Cloud Infrastructure & Big Data Architecture Portfolio
 Welcome! This repository functions as a documentation-first engineering portfolio to showcase some of major successful enterprise projects. To comply with professional standards and corporate intellectual property regulations, the underlying deployment source code remains in private repositories. 
 
@@ -17,10 +14,13 @@ Below are the architectural breakdowns, core design patterns, and benchmarking r
 
 ```mermaid
 graph TD
-    Data[Raw Enterprise Data: 1500+ Columns] -->|Optimized Storage Layout| Iceberg[Apache Iceberg Metadata Layer]
-    Iceberg -->|File Pruning & Indexing| Query[Analytical Data Warehouse Queries]
-    Query -->|Result| Output[Reduced Query Scan Times]
-    style Iceberg fill:#f9f,stroke:#333,stroke-width:2px
+    Data(Raw Enterprise Data: 1500+ Columns) -->|Optimized Storage Layout| Iceberg[Apache Iceberg Metadata Layer]
+    Iceberg -->|File Pruning & Indexing| Query(Analytical Data Warehouse Queries)
+    Query -->|Result| Output(Reduced Query Scan Times)
+    style Iceberg fill:#232F3E,stroke:#333,stroke-width:1px,color:#fff
+    style Data fill:#FF9900,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
+    style Query fill:#FF9900,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
+    style Output fill:#1A73E8,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
 ```
 
 ---
@@ -32,10 +32,12 @@ graph TD
 
 ```mermaid
 graph LR
-    IDE[SageMaker Studio IDE] -->|Rapid Code Edit| Pipeline[Custom CI/CD Pipeline Workaround]
-    Pipeline -->|Single Iteration Execution| EMR[AWS EMR Scalable Compute]
+    IDE(SageMaker Studio IDE) -->|Rapid Code Edit| Pipeline[Custom CI/CD Pipeline Workaround]
+    Pipeline -->|Single Iteration Execution| EMR(AWS EMR Scalable Compute)
     EMR -->|Instant Feedback| IDE
-    style Pipeline fill:#bbf,stroke:#333,stroke-width:2px
+    style Pipeline fill:#232F3E,stroke:#333,stroke-width:1px,color:#fff
+    style IDE fill:#FF9900,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
+    style EMR fill:#FF9900,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
 ```
 
 ---
@@ -47,10 +49,13 @@ graph LR
 
 ```mermaid
 graph LR
-    User[SageMaker Studio IDE] -->|Mounts & Writes Code| EFS[(Amazon EFS Share)]
-    EFS -->|Zero-Latency Code Sync| Workers[Transient Spark Workers]
-    Workers -->|Distributed Workload Run| EKS[Amazon EKS Cluster]
-    style EFS fill:#bfb,stroke:#333,stroke-width:2px
+    User(SageMaker Studio IDE) -->|Mounts & Writes Code| EFS[(Amazon EFS Share)]
+    EFS -->|Zero-Latency Code Sync| Workers(Transient Spark Workers)
+    Workers -->|Distributed Workload Run| EKS(Amazon EKS Cluster)
+    style EFS fill:#232F3E,stroke:#333,stroke-width:1px,color:#fff
+    style User fill:#FF9900,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
+    style Workers fill:#FF9900,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
+    style EKS fill:#1A73E8,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
 ```
 
 ---
@@ -62,10 +67,13 @@ graph LR
 
 ```mermaid
 graph TD
-    Streams[FSI / Banking Data Streams] -->|Ingest| Redshift[AWS Redshift Warehouse Layer]
+    Streams(FSI / Banking Data Streams) -->|Ingest| Redshift(AWS Redshift Warehouse Layer)
     Redshift -->|Pure PL/pgSQL SQL Workflow| ML[Built-in Redshift ML Templates]
-    ML -->|Zero In-Transit Movement| Flag[Low-Latency Automated Fraud Flags]
-    style ML fill:#fbb,stroke:#333,stroke-width:2px
+    ML -->|Zero In-Transit Movement| Flag(Low-Latency Automated Fraud Flags)
+    style ML fill:#232F3E,stroke:#333,stroke-width:1px,color:#fff
+    style Streams fill:#FF9900,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
+    style Redshift fill:#FF9900,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
+    style Flag fill:#1A73E8,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
 ```
 
 ---
@@ -77,10 +85,14 @@ graph TD
 
 ```mermaid
 graph LR
-    Data[Ingested Data Pools] -->|Glue Job Run| Rules[Configurable Parameter Rulesets]
+    Data(Ingested Data Pools) -->|Glue Job Run| Rules[Configurable Parameter Rulesets]
     Rules -->|Deequ Evaluation Engine| Status{Pass / Fail}
-    Status -->|Pass| Target[Clean Production Layer]
-    Status -->|Fail| Alerts[CloudWatch Quarantines & Alarms]
+    Status -->|Pass| Target(Clean Production Layer)
+    Status -->|Fail| Alerts(CloudWatch Quarantines & Alarms)
+    style Rules fill:#232F3E,stroke:#333,stroke-width:1px,color:#fff
+    style Data fill:#FF9900,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
+    style Target fill:#1A73E8,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
+    style Alerts fill:#D13438,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
 ```
 
 ---
@@ -92,9 +104,13 @@ graph LR
 
 ```mermaid
 graph TD
-    HPE[On-Premise HPE Ezmeral HBase] -->|Data Sync Pipeline| S3[(Amazon S3 / Storage Target)]
-    S3 -->|Hydrate Cluster| EMR[Transient AWS EMR HBase Nodes]
-    EMR -->|Validate Consistency| Active[Live Application Cutover]
+    HPE(On-Premise HPE Ezmeral HBase) -->|Data Sync Pipeline| S3[(Amazon S3 / Storage Target)]
+    S3 -->|Hydrate Cluster| EMR(Transient AWS EMR HBase Nodes)
+    EMR -->|Validate Consistency| Active(Live Application Cutover)
+    style S3 fill:#232F3E,stroke:#333,stroke-width:1px,color:#fff
+    style HPE fill:#FF9900,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
+    style EMR fill:#FF9900,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
+    style Active fill:#1A73E8,stroke:#333,stroke-width:1px,color:#fff,rx:10,ry:10
 ```
 
 ---
