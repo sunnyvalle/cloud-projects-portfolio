@@ -1,5 +1,5 @@
 # Cloud Infrastructure & Big Data Architecture Portfolio
-Welcome! This repository functions as a documentation-first engineering portfolio to showcase some of major successful enterprise projects. To comply with professional standards and corporate intellectual property regulations, the underlying deployment source code remains in private repositories. 
+Welcome! This repository functions as a documentation-first engineering portfolio for some successful enterprise projects. It shows only abstracted and high level overview of whole project done for the customer. To comply with professional standards and corporate intellectual property regulations, the underlying deployment source code remains in private repositories. If you'd like to know more about projects and tech details, let me know and be happy to go through. 
 
 Below are the architectural breakdowns, core design patterns, and benchmarking results of enterprise workloads I have designed and implemented.
 
